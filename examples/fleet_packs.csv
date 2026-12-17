@@ -1,0 +1,4 @@
+pack_id,profile,cycle_count,months_old,measured_fcc_mah,cell_delta_mv,measured_ir_mohm,cycles_per_week
+g1-pack-a01,g1-edu,42,5,8760,11.5,16.8,4.0
+go2-pack-b02,go2-edu,165,14,13100,28.0,23.5,5.0
+b2-pack-c03,b2-industrial,460,26,35200,58.0,19.2,4.5
