@@ -4,6 +4,19 @@
 > - **New Unitree Export & Spare Packs (`GUMA Robots`)**: [Contact Desk](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top8&utm_campaign=unitree_soh_estimator) · [Robots Studio Demo](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_top8&utm_campaign=unitree_soh_estimator) · `400-160-6010` · `hi@lllrobots.com`
 <!-- JIFUBAO_TOP_DESK:END -->
 
+<!-- R48_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_fleet_choreography_sync.webp" alt="Unitree G1 fleet multi-show cycle planning 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-cycle-soh-estimator">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://robotandpet.com/api/v1/assets/real-shots/unitree-r1-4.webp" alt="Unitree R1 hardware battery SOH evaluation"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-cycle-soh-estimator">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-cycle-soh-estimator">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/unitree-battery-cycle-soh-estimator.git && cd unitree-battery-cycle-soh-estimator && PYTHONPATH=src python3 -m unittest discover -s tests</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-cycle-soh-estimator"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-cycle-soh-estimator"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-cycle-soh-estimator"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r48&utm_campaign=unitree-battery-cycle-soh-estimator"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R48_2026_VISUAL_HERO:END -->
+
 # unitree-battery-cycle-soh-estimator
 
 Zero-dependency Python 3.10+ CLI that grades pre-owned Unitree `Go2`, `R1`, `G1`, and `B2` lithium battery packs (`Grade A / Grade B / Replace`) from cycle count, calendar age, measured Full-Charge Capacity (`mAh`), cell voltage imbalance (`mV`), internal resistance (`mOhm`), and remaining swap-window budgets.
